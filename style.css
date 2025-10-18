@@ -1,0 +1,98 @@
+body {
+  background-image: url("https://news.harvard.edu/wp-content/uploads/2023/11/dog_brains_2500.png");
+  background-size: cover;
+  color: white;
+  font-size: 30px;
+  text-align: center;
+}
+
+.gallery {                       
+  background: rgba(44, 10, 49, 0.514);
+  border: 2px solid #071216;
+  padding: 80px 10px 100px 0px;
+  border-radius: 15px 0px 50px 25px;
+  margin: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+img {
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;         
+}
+.a1{
+  transition: all 3s ease;
+}
+.a1:hover{
+  border-radius: 30px;
+  transform:rotate(360deg) scale(1.5);
+}
+.a1 {
+  transition: all 0.5s ease-in-out;
+}
+.a2 {
+  transition: all 5s ease-in-out;
+}
+.a3 {
+  transition: all 2s ease-in-out;
+}
+.a4 {
+  transition: all 6s ease-in-out;
+}
+.a5 {
+  transition: all 0.2s ease-in-out;
+}
+.a6 {
+  transition: all 2.5s ease-in-out;
+}
+.a7 {
+  transition: all 3s ease-in-out;
+}
+.a8 {
+  transition: all 5s ease-in-out;
+}
+
+.a1:hover {
+  border-radius: 50%;
+  border: 2px black solid;
+  transform: scale(1.2);
+}
+
+.a2:hover {
+  transform: scale(2) rotate3d(1, 1, 0, 45deg);
+}
+
+.a3:hover {
+  transform: rotate(180deg) translateX(30px) translateY(-30px);
+  border-width: 8px;
+  border-color: #2ecc71;
+}
+
+.a4:hover {
+  transform: skewX(10deg) rotate(30deg);
+}
+
+.a5:hover {
+  transform: translateY(-20px) scale(0.5);
+  border-width: 10px;
+  border-color: blue;
+}
+
+.a6:hover {
+  transform: rotate(360deg) scale(1.7);
+  border-radius: 10px;
+}
+
+.a7:hover {
+  border-radius: 0;
+  transform: rotate(-360deg) scale(0.7);
+}
+
+.a8:hover {
+  border-radius: 0;
+  transform: rotate(-360deg) scale(0.7);
+}
